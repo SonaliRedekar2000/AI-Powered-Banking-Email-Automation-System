@@ -1,0 +1,69 @@
+# LLM Providers
+openai
+mistralai
+
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain_huggingface
+langgraph
+
+# OpenAI + Mistral Integrations
+langchain-openai
+langchain-mistralai
+
+# Embedding Models
+sentence-transformers
+tiktoken
+
+# Vector Databases
+chromadb
+faiss-cpu
+
+# Document Loaders
+pypdf
+unstructured
+python-docx
+
+# Environment Variables
+python-dotenv
+
+# API / Backend
+fastapi
+uvicorn
+
+# Utilities
+numpy
+pandas
+requests
+pydantic
+typing-extensions
+rich
+
+# UI
+streamlit
+jinja2
+
+# Tokenization / NLP
+nltk
+
+# Logging & Monitoring
+loguru
+
+# Async Support
+aiohttp
+
+# RAG Evaluation
+ragas
+datasets
+
+# Search / Research Tools
+tavily-python
+duckduckgo-search
+wikipedia
+arxiv
+
+# Web Scraping / Parsing
+beautifulsoup4
+lxml

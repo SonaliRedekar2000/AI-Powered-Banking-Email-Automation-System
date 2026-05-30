@@ -1,0 +1,57 @@
+
+
+mysql> CREATE DATABASE bank_db;
+
+
+mysql> USE bank_db;
+
+mysql>
+mysql> CREATE TABLE accounts (
+    ->     account_number VARCHAR(20) PRIMARY KEY,
+    ->     customer_name VARCHAR(100),
+    ->     balance INT
+    -> );
+
+
+mysql>
+mysql> CREATE TABLE card_transactions (
+    ->     id INT AUTO_INCREMENT PRIMARY KEY,
+    ->     card_number VARCHAR(30),
+    ->     transaction_date DATE,
+    ->     merchant VARCHAR(100),
+    ->     amount INT
+    -> );
+
+
+mysql> INSERT INTO accounts VALUES
+    -> ('1234567890', 'John Doe', 125000);
+
+
+mysql>
+mysql> INSERT INTO card_transactions
+    -> (card_number, transaction_date, merchant, amount)
+    -> VALUES
+    -> ('4567XXXX8901', '2026-05-10', 'Amazon', 1200),
+    -> ('4567XXXX8901', '2026-05-11', 'Swiggy', 500),
+    -> ('4567XXXX8901', '2026-05-12', 'Flipkart', 2500);
+
+
+mysql> select * from card_transactions;
+
+
+mysql> select * from accounts;
+
+
+mysql> INSERT INTO accounts VALUES ('1267567890', 'John Doe', 125000);
+
+
+mysql> INSERT INTO accounts VALUES ('1111111111', 'Sonali Redekar', 125000);
+
+
+mysql> INSERT INTO accounts VALUES ('2222222222', 'Aditya Redekar', 195000);
+
+
+mysql> select * from accounts;
+
+
+
